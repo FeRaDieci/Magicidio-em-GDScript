@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://3torsl2lqw6p"]
+
+[ext_resource type="Script" uid="uid://qr3p2nh4ya7x" path="res://batalha.gd" id="1_d20q3"]
+
+[node name="Batalha" type="Control" unique_id=1999427486]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_d20q3")
+metadata/_edit_lock_ = true
+
+[node name="PainelEventos" type="PanelContainer" parent="." unique_id=1518643722]
+layout_mode = 0
+offset_left = 832.0
+offset_top = 448.0
+offset_right = 1152.0
+offset_bottom = 640.0
+
+[node name="Evento" type="Label" parent="PainelEventos" unique_id=1531925928]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+text = "Evento"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PainelAcoes" type="PanelContainer" parent="." unique_id=314032353]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 256.0
+offset_right = 384.0
+offset_bottom = 448.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PainelAcoes" unique_id=651164436]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BotaoMagias" type="Button" parent="PainelAcoes/VBoxContainer" unique_id=1003271080]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Lançar Magia"
+
+[node name="BotaoMeditar" type="Button" parent="PainelAcoes/VBoxContainer" unique_id=137889850]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Meditar"
+
+[node name="PainelMagias" type="PanelContainer" parent="." unique_id=392978153]
+visible = false
+layout_mode = 0
+offset_left = 384.0
+offset_top = 256.0
+offset_right = 640.0
+offset_bottom = 448.0
+
+[node name="GridContainer" type="GridContainer" parent="PainelMagias" unique_id=2095004825]
+layout_mode = 2
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="BotaoMagia1" type="Button" parent="PainelMagias/GridContainer" unique_id=161396470]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 1"
+
+[node name="BotaoMagia2" type="Button" parent="PainelMagias/GridContainer" unique_id=2082374294]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 2"
+
+[node name="BotaoMagia3" type="Button" parent="PainelMagias/GridContainer" unique_id=1064462272]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 3"
+
+[node name="BotaoMagia4" type="Button" parent="PainelMagias/GridContainer" unique_id=1621311451]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 4"
+
+[node name="InfoMago" type="PanelContainer" parent="." unique_id=1374078770]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 512.0
+offset_right = 384.0
+offset_bottom = 597.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InfoMago" unique_id=1728998086]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NomeMago" type="Label" parent="InfoMago/VBoxContainer" unique_id=646290829]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Mago"
+horizontal_alignment = 1
+
+[node name="VidaMago" type="Label" parent="InfoMago/VBoxContainer" unique_id=1742277158]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Vida"
+horizontal_alignment = 1
+
+[node name="ManaMago" type="Label" parent="InfoMago/VBoxContainer" unique_id=399976078]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Mana"
+horizontal_alignment = 1
+
+[node name="InfoInimigo" type="PanelContainer" parent="." unique_id=1105858594]
+layout_mode = 0
+offset_left = 832.0
+offset_top = 128.0
+offset_right = 960.0
+offset_bottom = 192.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InfoInimigo" unique_id=22488214]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NomeInimigo" type="Label" parent="InfoInimigo/VBoxContainer" unique_id=1745307831]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Inimigo"
+horizontal_alignment = 1
+
+[node name="VidaInimigo" type="Label" parent="InfoInimigo/VBoxContainer" unique_id=1260104136]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Vida"
+horizontal_alignment = 1
+
+[node name="RodadaTurno" type="PanelContainer" parent="." unique_id=1524176925]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -528.0
+offset_top = 576.0
+offset_right = -448.0
+offset_bottom = 640.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RodadaTurno" unique_id=73729499]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Rodada" type="Label" parent="RodadaTurno/VBoxContainer" unique_id=1812339187]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Rodada"
+horizontal_alignment = 1
+
+[node name="Turno" type="Label" parent="RodadaTurno/VBoxContainer" unique_id=327215601]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Turno de"
+horizontal_alignment = 1
