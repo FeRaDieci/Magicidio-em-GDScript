@@ -1,7 +1,7 @@
 {
 	"Projétil Mágico": {
 		"tipo": "DANO",
-		"descrição": "Magia básica de ataque que todos os magos de combate sabem. Apesar de mais fraca que outras magias, pode ser perfeita para um cheque-mate!",
+		"descrição": "Magia básica de ataque que todos os magos de combate sabem. Apesar de mais fraca que outras magias, pode ser perfeita para um xeque-mate!",
 		"valores do efeito": [3, 12],
 		"valor médio do efeito": 8,
 		"multiplicador do custo": 1.2,

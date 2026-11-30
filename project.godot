@@ -19,7 +19,6 @@ config/icon="res://icon.svg"
 
 Magias="*uid://cco87i4eqa574"
 Inimigos="*uid://cc6lga878uwwu"
-Mago="*uid://3tm3a4qpvroh"
 
 [display]
 
