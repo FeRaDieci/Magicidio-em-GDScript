@@ -1,7 +1,7 @@
 {
 	"Boneco de Treino Mágico": {
-		"vida": 9999,
-		"estâmina": 9999,
-		"magias": []
+		"vida": 10000,
+		"estâmina": 8000,
+		"magias": ["Nenhuma"]
 	}
 }
