@@ -1,4 +1,4 @@
-class_name Mg
+class_name Mago
 extends RefCounted
 
 var vida := 100
@@ -7,6 +7,7 @@ var mana := 80
 var mana_max := 80
 var nome: String
 var estado_magias = {}
+var iniciativa := 0
 
 func _init(parametro_nome: String) -> void:
 	nome = parametro_nome
@@ -24,3 +25,6 @@ func meditar() -> String:
 	else:
 		mana += recuperada
 		return nome + " meditou e recuperou " + str(recuperada) + " de mana."
+
+func rolar_iniciativa():
+	iniciativa = randi_range(1, 100)

@@ -10,7 +10,7 @@
 	},
 	"Cura": {
 		"tipo": "REGENERATIVO",
-		"descrição": "Magia de regenerativa básica, que normalmente define define sua sobrevivência. Apesar de comum hoje em dia, já foi a magia mais complexa da humanidade em tempos antigos!",
+		"descrição": "Magia regenerativa básica, que normalmente define sua sobrevivência. Apesar de comum hoje em dia, já foi a magia mais complexa da humanidade em tempos antigos!",
 		"valores do efeito": [1, 10],
 		"valor médio do efeito": 6,
 		"multiplicador do custo": 1.35,
@@ -28,7 +28,7 @@
 	},
 	"Chamejar": {
 		"tipo": "STATUS",
-		"descrição": "Magia de ataque que lança chamas no alvo. As chamas duram a quantidade de rodadas sorteada no efeito. A cada rodadam, o alvo sofre 4 de dano por rodada, inclusive na primeira.",
+		"descrição": "Magia de ataque que lança chamas no alvo. As chamas duram a quantidade de rodadas sorteada no efeito. A cada rodada, o alvo sofre 4 de dano por rodada, inclusive na primeira.",
 		"valores do efeito": [1, 4],
 		"valor médio do efeito": 3,
 		"multiplicador do custo": 1.25,
