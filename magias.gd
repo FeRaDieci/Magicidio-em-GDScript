@@ -24,3 +24,17 @@ func cura(magia: String, usuario: Mago) -> String:
 		usuario.vida += regeneracao
 		usuario.mana -= custo
 		return "%s usou %s e recuperou sua vida em %d!" % [usuario.nome, magia, regeneracao]
+
+func resistencia(magia: String, usuario: Mago) -> String:
+	var efeito = randi_range(ma[magia]["valores do efeito"][0], ma[magia]["valores do efeito"][1])
+	var custo = roundi(efeito * ma[magia]["multiplicador do custo"])
+	
+	if custo > usuario.mana:
+		usuario.mana = 0
+		return "%s tentou usar %s, mas sua mana se esgotou antes que conseguisse liberá-la! Agora %s deve meditar para recuperar sua mana." % [usuario.nome, magia, usuario.nome]
+		
+	else:
+		usuario.defensiva_ativa = magia
+		usuario.valor_defensiva = efeito
+		usuario.mana -= custo
+		return "%s usou %s. Todos os ataques contra %s são reduzidos em 25%%! %s aguenta até %d de dano no total!" % [usuario.nome, magia, usuario.nome, magia, efeito]

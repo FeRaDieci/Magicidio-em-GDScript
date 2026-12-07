@@ -18,7 +18,7 @@
 		"inicial": true
 	},
 	"Resistência": {
-		"tipo": "DEFESA",
+		"tipo": "DEFENSIVO",
 		"descrição": "Magia defensiva sem barreiras físicas básica. Reforça o corpo, reduzindo os danos, matematicamente, em 25% e cria uma camada que absorve o dano até certo ponto. O dano é reduzido antes de ser aplicado à resistência e, se a absorção for superada, o resto do dano acerta o usuário.",
 		"valores do efeito": [1, 8],
 		"valor médio do efeito": 5,

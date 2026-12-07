@@ -6,8 +6,12 @@ var vida_max := 100
 var mana := 80
 var mana_max := 80
 var nome: String
-var estado_magias = {}
+var estado_magias := {}
 var iniciativa := 0
+var defensiva_ativa := ""
+var valor_defensiva : int
+var validades_efeitos := []
+var efeitos := []
 
 func _init(parametro_nome: String) -> void:
 	nome = parametro_nome

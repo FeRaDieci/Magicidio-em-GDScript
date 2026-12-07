@@ -15,127 +15,16 @@ metadata/_edit_lock_ = true
 [node name="PainelEventos" type="PanelContainer" parent="." unique_id=1518643722]
 layout_mode = 0
 offset_left = 832.0
-offset_top = 448.0
+offset_top = 520.0
 offset_right = 1152.0
-offset_bottom = 640.0
+offset_bottom = 712.0
 
 [node name="Evento" type="Label" parent="PainelEventos" unique_id=1531925928]
 custom_minimum_size = Vector2(1, 0)
 layout_mode = 2
-text = "Evento"
+text = "Mago usou Magia contra Inimigo, causando X de dano!"
 horizontal_alignment = 1
 autowrap_mode = 3
-
-[node name="PainelAcoes" type="PanelContainer" parent="." unique_id=314032353]
-layout_mode = 0
-offset_left = 128.0
-offset_top = 256.0
-offset_right = 384.0
-offset_bottom = 448.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="PainelAcoes" unique_id=651164436]
-layout_mode = 2
-theme_override_constants/separation = 10
-
-[node name="BotaoMagias" type="Button" parent="PainelAcoes/VBoxContainer" unique_id=1003271080]
-layout_mode = 2
-size_flags_vertical = 3
-text = "Lançar Magia"
-
-[node name="BotaoMeditar" type="Button" parent="PainelAcoes/VBoxContainer" unique_id=137889850]
-layout_mode = 2
-size_flags_vertical = 3
-text = "Meditar"
-
-[node name="PainelMagias" type="PanelContainer" parent="." unique_id=392978153]
-visible = false
-layout_mode = 0
-offset_left = 384.0
-offset_top = 256.0
-offset_right = 640.0
-offset_bottom = 448.0
-
-[node name="GridContainer" type="GridContainer" parent="PainelMagias" unique_id=2095004825]
-layout_mode = 2
-theme_override_constants/h_separation = 5
-theme_override_constants/v_separation = 10
-columns = 2
-
-[node name="BotaoMagia1" type="Button" parent="PainelMagias/GridContainer" unique_id=161396470]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-text = "Magia 1"
-
-[node name="BotaoMagia2" type="Button" parent="PainelMagias/GridContainer" unique_id=2082374294]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-text = "Magia 2"
-
-[node name="BotaoMagia3" type="Button" parent="PainelMagias/GridContainer" unique_id=1064462272]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-text = "Magia 3"
-
-[node name="BotaoMagia4" type="Button" parent="PainelMagias/GridContainer" unique_id=1621311451]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-text = "Magia 4"
-
-[node name="InfoMago" type="PanelContainer" parent="." unique_id=1374078770]
-layout_mode = 0
-offset_left = 256.0
-offset_top = 512.0
-offset_right = 384.0
-offset_bottom = 597.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="InfoMago" unique_id=1728998086]
-layout_mode = 2
-theme_override_constants/separation = 8
-
-[node name="NomeMago" type="Label" parent="InfoMago/VBoxContainer" unique_id=646290829]
-layout_mode = 2
-size_flags_vertical = 7
-text = "Mago"
-horizontal_alignment = 1
-
-[node name="VidaMago" type="Label" parent="InfoMago/VBoxContainer" unique_id=1742277158]
-layout_mode = 2
-size_flags_vertical = 7
-text = "Vida"
-horizontal_alignment = 1
-
-[node name="ManaMago" type="Label" parent="InfoMago/VBoxContainer" unique_id=399976078]
-layout_mode = 2
-size_flags_vertical = 7
-text = "Mana"
-horizontal_alignment = 1
-
-[node name="InfoInimigo" type="PanelContainer" parent="." unique_id=1105858594]
-layout_mode = 0
-offset_left = 832.0
-offset_top = 128.0
-offset_right = 960.0
-offset_bottom = 192.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="InfoInimigo" unique_id=22488214]
-layout_mode = 2
-theme_override_constants/separation = 8
-
-[node name="NomeInimigo" type="Label" parent="InfoInimigo/VBoxContainer" unique_id=1745307831]
-layout_mode = 2
-size_flags_vertical = 7
-text = "Inimigo"
-horizontal_alignment = 1
-
-[node name="VidaInimigo" type="Label" parent="InfoInimigo/VBoxContainer" unique_id=1260104136]
-layout_mode = 2
-size_flags_vertical = 7
-text = "Vida"
-horizontal_alignment = 1
 
 [node name="RodadaTurno" type="PanelContainer" parent="." unique_id=1524176925]
 layout_mode = 1
@@ -143,9 +32,9 @@ anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
 offset_left = -528.0
-offset_top = 576.0
+offset_top = 648.0
 offset_right = -448.0
-offset_bottom = 640.0
+offset_bottom = 712.0
 grow_horizontal = 0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="RodadaTurno" unique_id=73729499]
@@ -163,3 +52,139 @@ layout_mode = 2
 size_flags_vertical = 7
 text = "Turno de"
 horizontal_alignment = 1
+
+[node name="NomeMago" type="PanelContainer" parent="." unique_id=1628383007]
+custom_maximum_size = Vector2(456, -1)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -736.0
+offset_top = 480.0
+offset_right = -696.0
+offset_bottom = 520.0
+grow_horizontal = 0
+
+[node name="Label" type="Label" parent="NomeMago" unique_id=222805659]
+custom_minimum_size = Vector2(10, 0)
+custom_maximum_size = Vector2(-1, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Nome do Mago (no máximo 24 caracteres)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mago" type="PanelContainer" parent="." unique_id=624813175]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 520.0
+offset_right = 584.0
+offset_bottom = 712.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Mago" unique_id=851142753]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PainelAcoes" type="VBoxContainer" parent="Mago/HBoxContainer" unique_id=651164436]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BotaoMagias" type="Button" parent="Mago/HBoxContainer/PainelAcoes" unique_id=1003271080]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Lançar Magia"
+
+[node name="BotaoMeditar" type="Button" parent="Mago/HBoxContainer/PainelAcoes" unique_id=137889850]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Meditar"
+
+[node name="PainelMagias" type="GridContainer" parent="Mago/HBoxContainer" unique_id=2095004825]
+visible = false
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="BotaoMagia1" type="Button" parent="Mago/HBoxContainer/PainelMagias" unique_id=161396470]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 1"
+
+[node name="BotaoMagia2" type="Button" parent="Mago/HBoxContainer/PainelMagias" unique_id=2082374294]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 2"
+
+[node name="BotaoMagia3" type="Button" parent="Mago/HBoxContainer/PainelMagias" unique_id=1064462272]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 3"
+
+[node name="BotaoMagia4" type="Button" parent="Mago/HBoxContainer/PainelMagias" unique_id=1621311451]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Magia 4"
+
+[node name="InfoMago" type="VBoxContainer" parent="Mago/HBoxContainer" unique_id=773941761]
+custom_minimum_size = Vector2(192, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Mago/HBoxContainer/InfoMago" unique_id=2059620763]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="VidaMago" type="Label" parent="Mago/HBoxContainer/InfoMago/HBoxContainer2" unique_id=1949972949]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Vida"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Mana" type="Label" parent="Mago/HBoxContainer/InfoMago/HBoxContainer2" unique_id=1466328452]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Mana"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Mago/HBoxContainer/InfoMago" unique_id=664843854]
+custom_minimum_size = Vector2(192, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="DefensivaMago" type="Label" parent="Mago/HBoxContainer/InfoMago/HBoxContainer" unique_id=887111039]
+custom_minimum_size = Vector2(92, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Defensiva"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ValorDefensivaMago" type="Label" parent="Mago/HBoxContainer/InfoMago/HBoxContainer" unique_id=30731143]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "X"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
