@@ -1,7 +1,7 @@
 {
 	"Boneco de Treino Mágico": {
-		"vida": 10000,
-		"estâmina": 8000,
+		"vida": 9999,
+		"mana": 8000,
 		"ataques": [],
 		"tipo": "Máquina"
 	}
